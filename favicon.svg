@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="지금할인 핫딜">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a50"/>
+      <stop offset="1" stop-color="#e85d2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#g)"/>
+  <path d="M20 44 L44 20" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="22" cy="23" r="5.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="42" cy="41" r="5.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+</svg>

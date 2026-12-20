@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wwony777-web.github.io/jigeumhalin-deals/sitemap.xml
